@@ -1,0 +1,16 @@
+username,password,firstname,lastname,ou,email,streetaddress,city,zipcode,state,country,telephone,jobtitle,company,department
+jdoe,TempPass123!,John,Doe,"OU=IT,DC=company,DC=local",john.doe@company.local,123 Main Street,New York,10001,NY,USA,-655,Software Engineer,TechCorp,Information Technology
+asmith,SecureP@ss456,Alice,Smith,"OU=HR,DC=company,DC=local",alice.smith@company.local,456 Oak Avenue,Los Angeles,90210,CA,USA,-656,HR Manager,TechCorp,Human Resources
+bwilson,MyP@ssw0rd789,Bob,Wilson,"OU=Finance,DC=company,DC=local",bob.wilson@company.local,789 Pine Road,Chicago,60601,IL,USA,-657,Financial Analyst,TechCorp,Finance
+cjohnson,StrongPass321!,Carol,Johnson,"OU=Marketing,DC=company,DC=local",carol.johnson@company.local,321 Elm Street,Houston,77001,TX,USA,-658,Marketing Specialist,TechCorp,Marketing
+dgarcia,Password@2024,David,Garcia,"OU=IT,DC=company,DC=local",david.garcia@company.local,654 Maple Drive,Phoenix,85001,AZ,USA,-659,System Administrator,TechCorp,Information Technology
+ebrown,ComplexP@ss1,Emily,Brown,"OU=Sales,DC=company,DC=local",emily.brown@company.local,987 Cedar Lane,Philadelphia,19101,PA,USA,-660,Sales Representative,TechCorp,Sales
+fmiller,SafePass567!,Frank,Miller,"OU=Operations,DC=company,DC=local",frank.miller@company.local,147 Birch Street,San Antonio,78201,TX,USA,-661,Operations Manager,TechCorp,Operations
+gdavis,NewUser@123,Grace,Davis,"OU=HR,DC=company,DC=local",grace.davis@company.local,258 Spruce Avenue,San Diego,92101,CA,USA,-662,Recruiter,TechCorp,Human Resources
+hmartinez,TechPass890!,Henry,Martinez,"OU=IT,DC=company,DC=local",henry.martinez@company.local,369 Willow Road,Dallas,75201,TX,USA,-663,Network Engineer,TechCorp,Information Technology
+ianderson,UserP@ss2024,Isabella,Anderson,"OU=Marketing,DC=company,DC=local",isabella.anderson@company.local,741 Poplar Drive,San Jose,95101,CA,USA,-664,Content Creator,TechCorp,Marketing
+jthomas,DefaultPass1!,James,Thomas,"OU=Finance,DC=company,DC=local",james.thomas@company.local,852 Hickory Lane,Austin,78701,TX,USA,-665,Accountant,TechCorp,Finance
+kwhite,InitialP@ss456,Kate,White,"OU=Sales,DC=company,DC=local",kate.white@company.local,963 Ash Street,Jacksonville,32099,FL,USA,-666,Sales Manager,TechCorp,Sales
+lharris,TempLogin789!,Lucas,Harris,"OU=Operations,DC=company,DC=local",lucas.harris@company.local,159 Walnut Avenue,Fort Worth,76101,TX,USA,-667,Quality Assurance,TechCorp,Operations
+mclark,SecureAuth321,Maria,Clark,"OU=HR,DC=company,DC=local",maria.clark@company.local,357 Cherry Road,Columbus,43085,OH,USA,-668,Benefits Coordinator,TechCorp,Human Resources
+nlewis,AdminPass654!,Nathan,Lewis,"OU=IT,DC=company,DC=local",nathan.lewis@company.local,486 Magnolia Drive,Charlotte,28201,NC,USA,-669,Database Administrator,TechCorp,Information Technology
