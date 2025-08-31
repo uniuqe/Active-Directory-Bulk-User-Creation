@@ -8,7 +8,7 @@
 Import-Module activedirectory
 
 # Store the data from bulkusers.csv in the $ADUsers variable
-$ADUsers = Import-csv "C:\Users\Administrator\Desktop\Bulk Users\bulkusers.csv"
+$ADUsers = Import-csv "C:\Users\Bulk Users\bulkusers.csv"
 
 # Loop through each row containing user details in the CSV file
 foreach ($User in $ADUsers) {
@@ -51,7 +51,7 @@ foreach ($User in $ADUsers) {
             # Account will be created in the OU provided by the $OU variable read from the CSV file
             New-ADUser `
                 -SamAccountName $Username `
-                -UserPrincipalName "$Username@philia.lan" `
+                -UserPrincipalName "$Username@test.lan" `
                 -Name "$Firstname $Lastname" `
                 -GivenName $Firstname `
                 -Surname $Lastname `
